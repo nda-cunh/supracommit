@@ -4,7 +4,7 @@ Hard to find a commit name? I'm here to help you!
 
 **SupraCommit** is a powerful AI CLI tool designed to analyze your `git` staged changes and generate meaningful, structured, and professional commit messages.
 
-![SupraCommit in Action](./gitlab/readme_head.png)
+![SupraCommit in Action](./gitlab/supracommit.gif)
 
 ---
 
@@ -63,3 +63,15 @@ format: conventional_commits
 | **Atom** | `[<type>] <desc>` | `[fix] fix api bug` |
 | **Karma** | `<type>(<scope>): <subj>` | `fix(api): fix bug` |
 | **50/72** | `Capitalized (50 char max)` | `Fix bug in API` |
+
+
+
+
+![SupraCommit in Action](./gitlab/readme_head.png)
+
+
+
+
+
+
+
