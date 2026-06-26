@@ -1,6 +1,8 @@
 # 🚀 SupraCommit
 
-**SupraCommit** is a powerful AI-driven CLI tool designed to analyze your `git` staged changes and generate meaningful, structured, and professional commit messages. No more generic "update" messages—let AI document your progress with precision.
+Hard to find a commit name? I'm here to help you!
+
+**SupraCommit** is a powerful AI CLI tool designed to analyze your `git` staged changes and generate meaningful, structured, and professional commit messages.
 
 ![SupraCommit in Action](./gitlab/readme_head.png)
 
@@ -36,6 +38,7 @@ SupraCommit is compatible with the leading AI providers:
 | Gemini            | Google      |
 | OpenAI            | OpenAI      |
 | Mistral           | Mistral     |
+| Claude            | Anthropic   |
 | AIGlm             | Zhipu-AI    |
 
 ---
