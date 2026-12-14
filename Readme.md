@@ -40,6 +40,15 @@ SupraCommit is compatible with the leading AI providers:
 | Mistral           | Mistral     |
 | Claude            | Anthropic   |
 | AIGlm             | Zhipu-AI    |
+| Local             | Local       |
+| Copilot           | Github      |
+
+- note for local model add the prefix `local-` to the model name in the config file, for example:
+
+example: `local-qwen3-8b`
+
+for copilot use `copilot-`
+for mistal use `mistral-`
 
 ---
 
