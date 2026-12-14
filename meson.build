@@ -2,7 +2,7 @@ project(
   'supracommit',
   'vala',
   meson_version : '>= 1.0.0',
-  version : '1.7',
+  version : '2.2',
 )
 
 conf_data = configuration_data()
@@ -29,3 +29,11 @@ executable(
 )
 
 subdir('completion')
+
+if get_option('suprapack') == true
+  info_file = configure_file(input : 'info.in', output : 'info', configuration : conf_data)
+
+  install_data(info_file, install_dir: '.')
+else
+  meson.add_install_script('data/post_install')
+endif

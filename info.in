@@ -1,0 +1,8 @@
+name: @name@ 
+version: @version@
+author: nda-cunh
+description: Found a good commit for your project
+dependency:
+optional_dependency:
+exclude_package:
+binary: @name@ 
