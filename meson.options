@@ -1,1 +1,1 @@
-option('suprapack', type : 'boolean', value : true, description : 'create the info file for suprapack')
+option('suprapack', type : 'boolean', value : false, description : 'create the info file for suprapack')
